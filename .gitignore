@@ -37,3 +37,5 @@ htmlcov/
 venv/
 env/
 ENV/
+
+/demo_service
